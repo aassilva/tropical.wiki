@@ -21,7 +21,7 @@ Acompanhamento das ocorrências.
 
 | Nome | E-mail | Git |
 |------|--------|-----|
-| Antonio Arlis Santos da Silva | antonio.silva27@outlook.com | [@antoni-s](https://github.com/antoni-s) |
+| Antonio Arlis Santos da Silva | antoni-s@outlook.com | [@antoni-s](https://github.com/antoni-s) |
 | Keslley Lima da Silva | keslleyls@outlook.com | [@keslleylima](https://github.com/keslleylima) |
 
 ## Patrocinador
