@@ -1,0 +1,32 @@
+## Bem vindo à Wiki do Projeto Tropical!
+
+## Descrição do projeto
+### Justificativa
+Somente no primeiro trimestre de 2017 foram notificados:
+
+No Brasil 43.010 casos de febre chikungunya;
+No Brasil 7.079 casos de Zika;
+No Goiás (281,3 casos/100 mil habitantes) casos de dengue.
+São números altos e preocupante que fazem com que cada vez mais seja realizado politicas publicas e investimentos para o combate e prevenção das mesma, porém diverços fatores vem contribuindo para o insucesso das mesma. O Goiás Tropical surge como uma forma de organização de esforços para melhorar a eficiência e eficaz das politicas publicas voltadas a prevenção, controle e combate a doenças tropicais, com a participação dos moradores/cidadãos.
+
+### Escopo
+Este projeto limita-se ao desenvolvimento do aplicativo móvel (smartphone/android) que atende o cidadão. Faz parte do escopo:
+
+O registro/cadastro de cidadão;
+O registro de ocorrência;
+O mural de noticias;
+Acompanhamento das ocorrências.
+
+## Equipe
+
+| Nome | E-mail | Git |
+|------|--------|-----|
+| Antonio Arlis Santos da Silva | antonio.silva27@outlook.com | [@antoni-s](https://github.com/antoni-s) |
+| Keslley Lima da Silva | keslleyls@outlook.com | [@keslleylima](https://github.com/keslleylima) |
+
+## Patrocinador
+
+| Nome | E-mail | Github |
+|------|--------|--------|
+| Marcelo Ricardo Quinta | marcelo@inf.ufg.br | [@marceloquinta](https://github.com/marceloquinta) |
+
